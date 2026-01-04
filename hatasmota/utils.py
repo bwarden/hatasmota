@@ -79,6 +79,11 @@ def get_topic_command(config: ConfigType) -> str:
     return _get_topic_cmnd(config)
 
 
+def get_topic_command_gpio(config: ConfigType) -> str:
+    """Get topic for command gpio."""
+    return _get_topic_cmnd(config) + "GPIO"
+
+
 def get_topic_command_state(config: ConfigType) -> str:
     """Get topic for command power."""
     return _get_topic_cmnd(config) + "STATE"
